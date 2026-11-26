@@ -11,7 +11,7 @@ import time
 import cv2
 import numpy as np
 
-KAMERA = int(sys.argv[1]) if len(sys.argv) > 1 else 0
+KAMERA = int(sys.argv[1]) if len(sys.argv) > 1 else 3
 GENISLIK, YUKSEKLIK = 1920, 1080
 
 # Esikleme ayarlari (d tusuyla acilan pencereden canli degistirilebilir)
